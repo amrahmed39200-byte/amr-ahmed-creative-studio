@@ -48,3 +48,37 @@
 .case-footer .wordmark span{display:block;font:600 8px "DM Sans";letter-spacing:.2em;margin-top:7px}
 @media(max-width:800px){.case-hero{grid-template-columns:1fr}.case-art{min-height:380px}.case-overview-copy,.case-facts{margin-left:0}.case-deliverable-grid{grid-template-columns:repeat(2,1fr)}.case-palette{grid-template-columns:1fr}.case-palette .case-section-label,.palette-copy,.palette-swatches{grid-column:1}.case-approach{grid-template-columns:1fr;gap:35px}}
 @media(max-width:520px){.case-breadcrumb{font-size:8px}.case-hero{padding-top:45px}.case-art{min-height:320px}.case-art-word{font-size:46px}.case-deliverable-grid{grid-template-columns:1fr 1fr;gap:25px 16px}.case-deliverable-grid h3{font-size:16px;margin-top:22px}.palette-swatches{gap:6px}.swatch{min-height:130px;padding:9px}.swatch strong{font-size:10px}.swatch span{font-size:8px}.case-facts div{grid-template-columns:100px 1fr}.case-footer{flex-wrap:wrap}.case-footer small{position:static;width:100%}}
+
+/* MINARAS identity story and applications */
+.case-story,.case-identity-system,.case-application-note{width:min(1440px,100%);margin:auto;padding:clamp(72px,9vw,120px) var(--gutter);border-top:1px solid var(--line)}
+.case-story{display:grid;grid-template-columns:.72fr 1.28fr;gap:42px 8vw}
+.case-story>.case-section-label,.case-identity-system>.case-section-label,.case-application-note>.case-section-label{grid-column:1/-1}
+.case-story-copy{grid-column:2;max-width:720px}
+.case-story-copy h2,.identity-system-copy h2,.case-application-note h2{font:600 clamp(42px,6vw,78px)/.98 Manrope;letter-spacing:-.08em;margin:12px 0 25px}
+.case-story-copy h2 em,.identity-system-copy h2 em,.case-application-note h2 em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
+.case-story-copy p:not(.eyebrow),.identity-system-copy p,.case-application-note p{max-width:680px;font-size:14px;line-height:1.9;color:var(--muted)}
+.case-story-visual{grid-column:2;background:#711f32;color:#f1ebdd;min-height:280px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;margin:0}
+.bridge-diagram{height:210px;position:relative;overflow:hidden;border-bottom:1px solid #f1ebdd66}
+.bridge-tower{position:absolute;bottom:0;width:3px;height:78%;background:#f1ebdd;transform-origin:bottom}
+.tower-left{left:28%;transform:skew(-12deg)}
+.tower-right{right:28%;transform:skew(12deg)}
+.bridge-deck{position:absolute;bottom:24%;left:8%;right:8%;height:2px;background:#f1ebdd}
+.bridge-cable{position:absolute;bottom:24%;height:1px;width:40%;background:#f1ebdd88;transform-origin:left}
+.cable-one{left:28%;transform:rotate(-26deg)}
+.cable-two{left:28%;transform:rotate(-52deg)}
+.cable-three{left:72%;transform:rotate(206deg)}
+.cable-four{left:72%;transform:rotate(232deg)}
+.bridge-caption{display:flex;justify-content:space-between;gap:10px;font-size:8px;letter-spacing:.14em;margin-top:18px}
+.case-story-sequence{grid-column:2;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.case-story-sequence>div,.identity-details>div{border-top:1px solid var(--line);padding-top:15px}
+.case-story-sequence span,.identity-details span{display:block;font-size:8px;letter-spacing:.14em;color:var(--accent);margin-bottom:20px}
+.case-story-sequence strong,.identity-details strong{display:block;font:600 16px Manrope;letter-spacing:-.03em}
+.case-story-sequence p,.identity-details p{font-size:11px;line-height:1.8;color:var(--muted)}
+.case-identity-system{display:grid;grid-template-columns:.72fr 1.28fr;gap:42px 8vw;background:var(--paper-2)}
+.identity-system-copy{grid-column:2;max-width:700px}
+.identity-details{grid-column:2;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.identity-details .didot-sample{font:italic 28px Georgia,serif}
+.case-application-note{display:grid;grid-template-columns:.72fr 1.28fr;gap:8vw}
+.case-application-note>div:last-child{grid-column:2;max-width:700px}
+@media(max-width:800px){.case-story,.case-identity-system,.case-application-note{grid-template-columns:1fr;gap:35px}.case-story-copy,.case-story-visual,.case-story-sequence,.identity-system-copy,.identity-details,.case-application-note>div:last-child{grid-column:1}.case-story-sequence,.identity-details{grid-template-columns:1fr 1fr}.case-story>.case-section-label,.case-identity-system>.case-section-label,.case-application-note>.case-section-label{grid-column:1}}
+@media(max-width:520px){.case-story-sequence,.identity-details{grid-template-columns:1fr}.case-story-visual{padding:18px}.bridge-diagram{height:170px}}
