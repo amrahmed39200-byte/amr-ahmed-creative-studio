@@ -128,3 +128,17 @@
 @media(max-width:520px){.story-trio{grid-template-columns:1fr}.story-trio img{min-height:0}}
 .case-study{--accent:#711f32}
 .case-study .case-section-label{color:#6b6860}
+
+/* MINARAS: bridge to mark, three steps */
+.story-steps{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:10px}
+.story-step{margin:0;display:flex;flex-direction:column;gap:16px}
+.step-img{position:relative;aspect-ratio:1.05/1;background:#e6e0d2;display:flex}
+.step-img img{display:block;width:100%;height:100%;object-fit:cover}
+.step-img.step-final{background:#f1ebdd;border:1px solid #d7d0c3;align-items:center;justify-content:center}
+.step-img.step-final img{width:72%;height:auto;object-fit:contain}
+.story-step:not(:last-child) .step-img::after{content:"";position:absolute;right:-35px;top:50%;width:14px;height:14px;border-top:5px solid #3d3d3d;border-right:5px solid #3d3d3d;transform:translateY(-50%) rotate(45deg)}
+.story-step figcaption span{display:block;font-size:8px;letter-spacing:.14em;color:var(--accent);margin-bottom:14px}
+.story-step figcaption strong{display:block;font:600 18px Manrope;letter-spacing:-.03em}
+.story-step figcaption p{font-size:11px;line-height:1.8;color:var(--muted);margin:8px 0 0;max-width:300px}
+@media(max-width:800px){.story-steps{grid-template-columns:1fr;gap:52px}.story-step:not(:last-child) .step-img::after{right:auto;left:50%;top:auto;bottom:-36px;transform:translateX(-50%) rotate(135deg)}.step-img{aspect-ratio:1.2/1}}
+@media(max-width:800px){.story-step{position:relative}.story-step:not(:last-child) .step-img::after{display:none}.story-step:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-33px;width:14px;height:14px;border-top:5px solid #3d3d3d;border-right:5px solid #3d3d3d;transform:translateX(-50%) rotate(135deg)}}
