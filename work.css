@@ -103,3 +103,28 @@
 .logo-variations img{display:block;width:100%;height:auto}
 .logo-variations figure:nth-child(2) figcaption{color:#f1ebdd}
 @media(max-width:800px){.visual-system-intro{margin-left:0}.case-art-logo{min-height:300px}.logo-variations{grid-template-columns:1fr}}
+
+
+/* MINARAS: real mockups and logo variations */
+.story-trio{grid-column:2;display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.story-trio figure{margin:0;display:flex;flex-direction:column}
+.story-trio img{display:block;width:100%;height:100%;object-fit:cover;min-height:260px}
+.story-photo{background:#d9d4c8}
+.story-mark{background:#711f32}
+.story-mark img{object-fit:contain;padding:clamp(28px,6vw,70px)}
+.story-trio figcaption,.mockup-gallery figcaption,.logo-variations figcaption{padding:12px 14px;font-size:8px;letter-spacing:.14em;color:var(--muted)}
+.story-mark figcaption{color:#f1ebdd}
+.mockup-gallery{display:grid;gap:14px;margin:0 0 14px}
+.mockup-gallery figure{margin:0;background:#e6e0d2}
+.mockup-gallery img{display:block;width:100%;height:auto}
+.logo-variations{grid-template-columns:repeat(4,1fr);gap:14px}
+.logo-variations figure{background:#f1ebdd;border:1px solid #d7d0c3;display:flex;flex-direction:column}
+.logo-variations figure.lv-black{background:#121212;border-color:#121212}
+.logo-variations figure.lv-burg{background:#711f32;border-color:#711f32}
+.logo-variations figure:nth-child(2){background:#121212}
+.logo-variations img{padding:14% 12% 6%}
+.logo-variations figure.lv-black figcaption,.logo-variations figure.lv-burg figcaption{color:#f1ebdd}
+@media(max-width:800px){.story-trio{grid-column:1}.logo-variations{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.story-trio{grid-template-columns:1fr}.story-trio img{min-height:0}}
+.case-study{--accent:#711f32}
+.case-study .case-section-label{color:#6b6860}

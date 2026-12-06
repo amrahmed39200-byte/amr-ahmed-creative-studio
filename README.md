@@ -3,6 +3,7 @@
 Responsive portfolio and client-inquiry website built with plain HTML, CSS and JavaScript (no build step).
 
 ## Files
+- `work/minaras.html` — MINARAS case study (real mockups from the brand identity guide in `assets/minaras/`)
 - `index.html` — website sections and the project inquiry form
 - `styles.css` — responsive styling
 - `script.js` — mobile navigation, project filter, and form submission

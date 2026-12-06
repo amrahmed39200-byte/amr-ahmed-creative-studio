@@ -986,3 +986,9 @@ footer > a:not(.wordmark) { display: inline-flex; align-items: center; gap: 10px
 .hero-proof .hero-specialties strong{font-size:16px}
 .hero-proof .hero-specialties span{font-size:10px;line-height:1.35;text-wrap:balance}
 }
+
+.visual-minaras{background:#3b1520 url("assets/minaras/cover.webp") center top/cover no-repeat;color:#f1ebdd}
+.visual-minaras:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,.55) 0,rgba(18,18,18,0) 28%,rgba(18,18,18,0) 62%,rgba(18,18,18,.65) 100%)}
+.visual-minaras>*{position:relative;z-index:1}
+.visual-minaras .visual-type{display:none}
+.visual-minaras .visual-foot{margin-top:auto}
