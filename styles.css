@@ -990,3 +990,37 @@ footer > a:not(.wordmark) { display: inline-flex; align-items: center; gap: 10px
 .visual-minaras{background:#711f32;color:#f1ebdd}
 .visual-minaras .visual-mark{display:block;width:min(62%,340px);height:auto;margin:auto}
 .visual-minaras .visual-foot{margin-top:0;align-self:flex-start}
+
+
+/* Client testimonial — MINARAS */
+.testimonial-layout{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(38px,7vw,104px);align-items:center}
+.testimonial-heading h2{margin:0}
+.testimonial-card{position:relative;display:flex;flex-direction:column;min-height:390px;padding:clamp(26px,4vw,48px);background:#fbf8f1;border:1px solid #d9d0c3;box-shadow:0 18px 50px rgba(42,34,25,.055);overflow:hidden}
+.testimonial-card::after{content:"";position:absolute;right:-65px;top:-78px;width:190px;height:190px;border:1px solid rgba(113,31,50,.12);border-radius:50%;box-shadow:0 0 0 22px rgba(113,31,50,.025),0 0 0 44px rgba(113,31,50,.02);pointer-events:none}
+.testimonial-card-top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-bottom:20px;border-bottom:1px solid #e6dfd4}
+.testimonial-label,.testimonial-index{font:600 9px/1.4 "DM Sans",sans-serif;letter-spacing:.13em;color:#77716a}
+.testimonial-index{font-variant-numeric:tabular-nums}
+.testimonial-card .quote-mark{display:block;margin-top:29px;font:88px/.55 Georgia,serif;color:var(--accent,#f36c00)}
+.testimonial-card blockquote{position:relative;z-index:1;margin:18px 0 30px;color:#24211e;font:500 clamp(17px,1.65vw,22px)/1.62 "DM Sans",sans-serif;letter-spacing:-.025em}
+.testimonial-client{display:flex;align-items:center;gap:13px;margin-top:auto;padding-top:20px;border-top:1px solid #e6dfd4}
+.testimonial-avatar{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:50%;background:#711f32;color:#f1ebdd;font:600 12px "Manrope",sans-serif;letter-spacing:.04em}
+.testimonial-client-details{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+.testimonial-client-details strong{font:700 12px "Manrope",sans-serif;color:#24211e}
+.testimonial-client-details span{font:400 11px "DM Sans",sans-serif;color:#77716a}
+.testimonial-country{font:600 10px "DM Sans",sans-serif;letter-spacing:.12em;color:#77716a}
+.testimonial-project-tags{display:flex;flex-wrap:wrap;gap:8px;margin:19px 0 0 55px}
+.testimonial-project-tags span{padding:7px 9px;border:1px solid #e3dbcf;color:#77716a;font:600 8px "DM Sans",sans-serif;letter-spacing:.1em}
+.testimonial-project-link{display:inline-flex;align-items:center;gap:10px;margin-top:28px;color:#711f32;font:700 9px "DM Sans",sans-serif;letter-spacing:.12em;text-decoration:none}
+.testimonial-project-link span{font-size:15px;transition:transform .2s ease}
+.testimonial-project-link:hover span{transform:translate(3px,-3px)}
+@media(max-width:800px){
+ .testimonial-layout{grid-template-columns:1fr;gap:30px}
+ .testimonial-card{min-height:0;padding:27px}
+ .testimonial-card blockquote{font-size:18px;line-height:1.65}
+}
+@media(max-width:420px){
+ .testimonial-card{padding:22px}
+ .testimonial-card blockquote{font-size:16px}
+ .testimonial-project-tags{margin-left:0}
+ .testimonial-client-details strong{font-size:11px}
+}
